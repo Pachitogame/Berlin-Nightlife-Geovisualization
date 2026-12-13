@@ -8,3 +8,4 @@ streamlit
 streamlit-folium
 osmnx
 openai
+pytest
